@@ -183,7 +183,8 @@ I specialize in building high-performance data pipelines and stress-testing mode
 
 * **Looking for:** Data Engineering opportunities.
 * **Contact:** [avirukth@gmail.com](mailto:avirukth@gmail.com)
-* **LinkedIn:** [linkedin.com/in/avirukth-gt](www.linkedin.com/in/avirukth-thadaklur)
+* **LinkedIn:** [linkedin.com/in/avirukth-thadaklur](www.linkedin.com/in/avirukth-thadaklur)
+
 
 
 
