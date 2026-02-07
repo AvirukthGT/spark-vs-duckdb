@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  spark-runner:
+    image: jupyter/pyspark-notebook:latest
+    container_name: spark-benchmark
+    user: root # Run as root to allow pip installs easily
+    volumes:
+      - ./:/home/jovyan/work # Mounts your current folder to the container
+    working_dir: /home/jovyan/work
+    command: start.sh sleep infinity # Keeps the container running so we can log in
